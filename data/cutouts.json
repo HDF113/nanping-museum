@@ -1,0 +1,760 @@
+{
+  "total": 48,
+  "items": [
+    {
+      "id": "0001",
+      "name": "宋茶洋窑青白釉高圈足葵口瓷碗",
+      "era": "宋",
+      "category": "瓷器",
+      "cutout": "images/cutout/0001.webp",
+      "display": "images/display/0001_1.webp",
+      "thumb": "images/thumb/0001_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0002",
+      "name": "北宋景德镇窑青白釉瓜棱带盖瓷执壶",
+      "era": "北宋",
+      "category": "瓷器",
+      "cutout": "images/cutout/0002.webp",
+      "display": "images/display/0002_1.webp",
+      "thumb": "images/thumb/0002_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0003",
+      "name": "元青釉福寿纹双耳衔环瓷瓶",
+      "era": "元",
+      "category": "瓷器",
+      "cutout": "images/cutout/0003.webp",
+      "display": "images/display/0003_1.webp",
+      "thumb": "images/thumb/0003_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0004",
+      "name": "宋青釉堆贴蟠龙瓷壶",
+      "era": "宋",
+      "category": "瓷器",
+      "cutout": "images/cutout/0004.webp",
+      "display": "images/display/0004_1.webp",
+      "thumb": "images/thumb/0004_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0005",
+      "name": "明青釉瓷灯盏",
+      "era": "明",
+      "category": "瓷器",
+      "cutout": "images/cutout/0005.webp",
+      "display": "images/display/0005_1.webp",
+      "thumb": "images/thumb/0005_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0006",
+      "name": "元龙泉窑青釉瓷净瓶",
+      "era": "元",
+      "category": "瓷器",
+      "cutout": "images/cutout/0006.webp",
+      "display": "images/display/0006_1.webp",
+      "thumb": "images/thumb/0006_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "flat_removed",
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0007",
+      "name": "宋白釉剔束莲椭圆瓷枕",
+      "era": "宋",
+      "category": "瓷器",
+      "cutout": "images/cutout/0007.webp",
+      "display": "images/display/0007_1.webp",
+      "thumb": "images/thumb/0007_1.webp",
+      "w": 240,
+      "h": 159,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0008",
+      "name": "元龙泉青瓷褐彩双耳环瓶",
+      "era": "元",
+      "category": "瓷器",
+      "cutout": "images/cutout/0008.webp",
+      "display": "images/display/0008_1.webp",
+      "thumb": "images/thumb/0008_1.webp",
+      "w": 660,
+      "h": 1000,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0009",
+      "name": "元龙泉窑青釉荷叶盖罐",
+      "era": "元",
+      "category": "瓷器",
+      "cutout": "images/cutout/0009.webp",
+      "display": "images/display/0009_1.webp",
+      "thumb": "images/thumb/0009_1.webp",
+      "w": 800,
+      "h": 533,
+      "method": "ai3",
+      "flags": [
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0010",
+      "name": "明万历景德镇青花卧足碗",
+      "era": "明",
+      "category": "瓷器",
+      "cutout": "images/cutout/0010.webp",
+      "display": "images/display/0010_1.webp",
+      "thumb": "images/thumb/0010_1.webp",
+      "w": 240,
+      "h": 159,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0011",
+      "name": "元青釉瓷谷仓",
+      "era": "元",
+      "category": "瓷器",
+      "cutout": "images/cutout/0011.webp",
+      "display": "images/display/0011_1.webp",
+      "thumb": "images/thumb/0011_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0012",
+      "name": "唐青釉堆贴莲瓣双环瓷灯架",
+      "era": "唐",
+      "category": "瓷器",
+      "cutout": "images/cutout/0012.webp",
+      "display": "images/display/0012_1.webp",
+      "thumb": "images/thumb/0012_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0013",
+      "name": "宋建窑黑釉兔毫纹瓷盏",
+      "era": "宋",
+      "category": "瓷器",
+      "cutout": "images/cutout/0013.webp",
+      "display": "images/display/0013_1.webp",
+      "thumb": "images/thumb/0013_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "flat_removed",
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0014",
+      "name": "清设色游鱼图轴",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0014.webp",
+      "display": "images/display/0014_1.webp",
+      "thumb": "images/thumb/0014_1.webp",
+      "w": 666,
+      "h": 1000,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0015",
+      "name": "清吴东槐达摩一苇渡江图",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0015.webp",
+      "display": "images/display/0015_1.webp",
+      "thumb": "images/thumb/0015_1.webp",
+      "w": 666,
+      "h": 1000,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0016",
+      "name": "清吴东槐摹刘松年设色山水人物图轴",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0016.webp",
+      "display": "images/display/0016_1.webp",
+      "thumb": "images/thumb/0016_1.webp",
+      "w": 666,
+      "h": 1000,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0017",
+      "name": "清梅莊设色双鲤堂幅",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0017.webp",
+      "display": "images/display/0017_1.webp",
+      "thumb": "images/thumb/0017_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0018",
+      "name": "清晚期梁宗戴设色游鱼图轴",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0018.webp",
+      "display": "images/display/0018_1.webp",
+      "thumb": "images/thumb/0018_1.webp",
+      "w": 600,
+      "h": 900,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0019",
+      "name": "清梅莊设色麒麟送子图堂幅",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0019.webp",
+      "display": "images/display/0019_1.webp",
+      "thumb": "images/thumb/0019_1.webp",
+      "w": 600,
+      "h": 900,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0020",
+      "name": "清梅莊设色鸾凤鸳鸯堂幅",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0020.webp",
+      "display": "images/display/0020_1.webp",
+      "thumb": "images/thumb/0020_1.webp",
+      "w": 600,
+      "h": 900,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0021",
+      "name": "清廖尧章设色秋菊图轴",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0021.webp",
+      "display": "images/display/0021_1.webp",
+      "thumb": "images/thumb/0021_1.webp",
+      "w": 600,
+      "h": 900,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0022",
+      "name": "清晚期欧阳焘指画斗崖写意图轴",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0022.webp",
+      "display": "images/display/0022_1.webp",
+      "thumb": "images/thumb/0022_1.webp",
+      "w": 600,
+      "h": 900,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0023",
+      "name": "清康熙手迹“静中气象”",
+      "era": "清",
+      "category": "书画",
+      "cutout": "images/cutout/0023.webp",
+      "display": "images/display/0023_1.webp",
+      "thumb": "images/thumb/0023_1.webp",
+      "w": 240,
+      "h": 159,
+      "method": "ai3",
+      "flags": [
+        "paper"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0024",
+      "name": "清玉卧狗",
+      "era": "清",
+      "category": "玉器",
+      "cutout": "images/cutout/0024.webp",
+      "display": "images/display/0024_1.webp",
+      "thumb": "images/thumb/0024_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0025",
+      "name": "清玉手镯",
+      "era": "清",
+      "category": "玉器",
+      "cutout": "images/cutout/0025.webp",
+      "display": "images/display/0025_1.webp",
+      "thumb": "images/thumb/0025_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0026",
+      "name": "新石器时代玉璜",
+      "era": "新石器时代",
+      "category": "玉器",
+      "cutout": "images/cutout/0026.webp",
+      "display": "images/display/0026_1.webp",
+      "thumb": "images/thumb/0026_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0027",
+      "name": "清寿字三连玉饰件",
+      "era": "清",
+      "category": "玉器",
+      "cutout": "images/cutout/0027.webp",
+      "display": "images/display/0027_1.webp",
+      "thumb": "images/thumb/0027_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0028",
+      "name": "中华民国岫玉如意",
+      "era": "中华民国",
+      "category": "玉器",
+      "cutout": "images/cutout/0028.webp",
+      "display": "images/display/0028_1.webp",
+      "thumb": "images/thumb/0028_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0029",
+      "name": "清玉簪",
+      "era": "清",
+      "category": "玉器",
+      "cutout": "images/cutout/0029.webp",
+      "display": "images/display/0029_1.webp",
+      "thumb": "images/thumb/0029_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0030",
+      "name": "清玉雕螭虎纹单把杯",
+      "era": "清",
+      "category": "玉器",
+      "cutout": "images/cutout/0030.webp",
+      "display": "images/display/0030_1.webp",
+      "thumb": "images/thumb/0030_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0031",
+      "name": "清仙人骑兽纹圆形玉佩",
+      "era": "清",
+      "category": "玉器",
+      "cutout": "images/cutout/0031.webp",
+      "display": "images/display/0031_1.webp",
+      "thumb": "images/thumb/0031_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0032",
+      "name": "清玛瑙杯",
+      "era": "清",
+      "category": "玉器",
+      "cutout": "images/cutout/0032.webp",
+      "display": "images/display/0032_1.webp",
+      "thumb": "images/thumb/0032_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0033",
+      "name": "清凤鸟山竹纹圆形玉佩",
+      "era": "清",
+      "category": "玉器",
+      "cutout": "images/cutout/0033.webp",
+      "display": "images/display/0033_1.webp",
+      "thumb": "images/thumb/0033_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0034",
+      "name": "清蝙蝠形玉饰件",
+      "era": "清",
+      "category": "玉器",
+      "cutout": "images/cutout/0034.webp",
+      "display": "images/display/0034_1.webp",
+      "thumb": "images/thumb/0034_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0035",
+      "name": "明龙首玉带钩",
+      "era": "明",
+      "category": "玉器",
+      "cutout": "images/cutout/0035.webp",
+      "display": "images/display/0035_1.webp",
+      "thumb": "images/thumb/0035_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0036",
+      "name": "宋“子子孙孙其永保用”方形铜印",
+      "era": "宋",
+      "category": "青铜器",
+      "cutout": "images/cutout/0036.webp",
+      "display": "images/display/0036_1.webp",
+      "thumb": "images/thumb/0036_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0037",
+      "name": "明仿汉四神规矩铜镜",
+      "era": "明",
+      "category": "青铜器",
+      "cutout": "images/cutout/0037.webp",
+      "display": "images/display/0037_1.webp",
+      "thumb": "images/thumb/0037_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0038",
+      "name": "清魁星点斗铜像",
+      "era": "清",
+      "category": "青铜器",
+      "cutout": "images/cutout/0038.webp",
+      "display": "images/display/0038_1.webp",
+      "thumb": "images/thumb/0038_1.webp",
+      "w": 666,
+      "h": 1000,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0039",
+      "name": "宋桃形铜镜",
+      "era": "宋",
+      "category": "青铜器",
+      "cutout": "images/cutout/0039.webp",
+      "display": "images/display/0039_1.webp",
+      "thumb": "images/thumb/0039_1.webp",
+      "w": 1000,
+      "h": 666,
+      "method": "ai3",
+      "flags": [
+        "flat_removed",
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0040",
+      "name": "清寿字凤纹双铺首耳铜壶",
+      "era": "清",
+      "category": "青铜器",
+      "cutout": "images/cutout/0040.webp",
+      "display": "images/display/0040_1.webp",
+      "thumb": "images/thumb/0040_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0041",
+      "name": "清双耳簋式铜炉",
+      "era": "清",
+      "category": "青铜器",
+      "cutout": "images/cutout/0041.webp",
+      "display": "images/display/0041_1.webp",
+      "thumb": "images/thumb/0041_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "flat_removed",
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0042",
+      "name": "清十八手准提菩萨铜坐像",
+      "era": "清",
+      "category": "青铜器",
+      "cutout": "images/cutout/0042.webp",
+      "display": "images/display/0042_1.webp",
+      "thumb": "images/thumb/0042_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "flat_removed",
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0043",
+      "name": "清双耳四足铜炉",
+      "era": "清",
+      "category": "青铜器",
+      "cutout": "images/cutout/0043.webp",
+      "display": "images/display/0043_1.webp",
+      "thumb": "images/thumb/0043_1.webp",
+      "w": 600,
+      "h": 400,
+      "method": "ai3",
+      "flags": [
+        "flat_removed",
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0044",
+      "name": "唐神兽纹菱边铜镜",
+      "era": "唐",
+      "category": "青铜器",
+      "cutout": "images/cutout/0044.webp",
+      "display": "images/display/0044_1.webp",
+      "thumb": "images/thumb/0044_1.webp",
+      "w": 240,
+      "h": 159,
+      "method": "ai3",
+      "flags": [
+        "flat_removed",
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0045",
+      "name": "清龙眼木雕三子弥勒立像",
+      "era": "清",
+      "category": "其他藏品",
+      "cutout": "images/cutout/0045.webp",
+      "display": "images/display/0045_1.webp",
+      "thumb": "images/thumb/0045_1.webp",
+      "w": 666,
+      "h": 1000,
+      "method": "ai3",
+      "flags": [
+        "flat_removed",
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0046",
+      "name": "元石雕泗州佛坐像",
+      "era": "元",
+      "category": "其他藏品",
+      "cutout": "images/cutout/0046.webp",
+      "display": "images/display/0046_1.webp",
+      "thumb": "images/thumb/0046_1.webp",
+      "w": 666,
+      "h": 1000,
+      "method": "ai3",
+      "flags": [
+        "flat_removed"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0047",
+      "name": "宋琴式澄泥砚台",
+      "era": "宋",
+      "category": "其他藏品",
+      "cutout": "images/cutout/0047.webp",
+      "display": "images/display/0047_1.webp",
+      "thumb": "images/thumb/0047_1.webp",
+      "w": 240,
+      "h": 159,
+      "method": "ai3",
+      "flags": [
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    },
+    {
+      "id": "0048",
+      "name": "宋莲花形银杯",
+      "era": "宋",
+      "category": "其他藏品",
+      "cutout": "images/cutout/0048.webp",
+      "display": "images/display/0048_1.webp",
+      "thumb": "images/thumb/0048_1.webp",
+      "w": 240,
+      "h": 159,
+      "method": "ai3",
+      "flags": [
+        "flat_removed",
+        "leveled"
+      ],
+      "source": "南平市博物馆藏品官方图片 / 智能抠图"
+    }
+  ]
+}

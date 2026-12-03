@@ -1,0 +1,102 @@
+/* 双馆切换 / 语言切换 / 抠图展示适配 */
+.top-switch { position: relative; }
+.switch-btn {
+  display: flex; align-items: center; gap: 6px; height: 36px; padding: 0 11px;
+  border: 1px solid var(--border, rgba(120,220,210,.22)); border-radius: 8px;
+  background: rgba(10,24,32,.72); color: var(--text, #dbe9ea); font-size: 12px;
+  cursor: pointer; white-space: nowrap; transition: .22s;
+}
+.switch-btn:hover { color: var(--cyan); border-color: var(--cyan); background: rgba(60,230,208,.1); }
+.switch-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--cyan); box-shadow: 0 0 8px var(--cyan); }
+.caret { font-size: 10px; opacity: .7; }
+.lang-btn { font-weight: 600; letter-spacing: .02em; }
+.switch-menu {
+  position: absolute; right: 0; top: calc(100% + 8px); z-index: 200; min-width: 248px;
+  background: rgba(7,18,26,.97); border: 1px solid var(--border-strong, rgba(60,230,208,.35));
+  border-radius: 10px; padding: 6px; box-shadow: 0 18px 46px rgba(0,0,0,.6);
+  opacity: 0; visibility: hidden; transform: translateY(-6px); transition: .2s;
+}
+.switch-menu.open { opacity: 1; visibility: visible; transform: none; }
+.switch-option {
+  display: flex; flex-direction: column; gap: 2px; width: 100%; text-align: left;
+  padding: 9px 12px; border: 0; border-radius: 7px; background: transparent;
+  color: var(--text-soft, #a9c3c4); cursor: pointer; font-size: 13px;
+}
+.switch-option:hover, .switch-option.active { background: rgba(60,230,208,.12); color: var(--cyan); }
+.switch-option .opt-en { font-size: 10px; opacity: .65; letter-spacing: .03em; }
+
+/* 抠图文物：去掉卡片方形底纹，主体更突出 */
+.card-img-wrap { background: radial-gradient(ellipse at 50% 60%, rgba(60,230,208,.07), transparent 68%); }
+.card-img-wrap img, .featured-visual img, .orb-img, .q-image img, .q-img-option img,
+.match-item img, .related-item img, .view-thumb img, .lightbox-content img {
+  object-fit: contain;
+}
+/* 抠图文物在深色主题下的可辨识度增强：轻度提亮+对比+轮廓辉光，
+   解决深色器物（黑釉、青铜锈色）与深蓝背景糊在一起看不清的问题 */
+.card-img-wrap img.is-cutout {
+  filter: brightness(1.14) contrast(1.06) saturate(1.06)
+    drop-shadow(0 8px 18px rgba(0,0,0,.55)) drop-shadow(0 0 10px rgba(120,220,210,.22));
+}
+.featured-visual img.is-cutout, .orb-img.is-cutout {
+  filter: brightness(1.14) contrast(1.06) saturate(1.06)
+    drop-shadow(0 10px 24px rgba(0,0,0,.7)) drop-shadow(0 0 16px rgba(120,220,210,.26));
+}
+.q-image img.is-cutout, .q-img-option img.is-cutout, .match-item img.is-cutout,
+.related-item img.is-cutout, .view-thumb img.is-cutout, .lightbox-content img.is-cutout {
+  filter: brightness(1.12) contrast(1.05) saturate(1.05)
+    drop-shadow(0 6px 16px rgba(0,0,0,.5)) drop-shadow(0 0 10px rgba(120,220,210,.2));
+}
+.q-img-option img, .match-item img, .view-thumb img { background: radial-gradient(circle at 50% 45%, rgba(90,210,210,.09), transparent 70%); }
+
+/* 极端细长文物（毛笔、尺、簪）：竖置缩略图会退化成一条线，改为横置展示 */
+.card-img-wrap img.is-elongated {
+  transform: rotate(-90deg);
+  max-width: 92%;
+  max-height: 92%;
+}
+.artifact-card:hover .card-img-wrap img.is-elongated { transform: rotate(-90deg) scale(1.06); }
+
+/* 游戏区文物图：统一轻度提亮 + 轮廓辉光，保证深色器物清晰可辨 */
+.q-image img, .q-img-option img, .match-item img, .order-card img {
+  filter: brightness(1.12) contrast(1.05) saturate(1.05)
+    drop-shadow(0 6px 14px rgba(0,0,0,.5)) drop-shadow(0 0 9px rgba(120,220,210,.18));
+}
+.q-image img { filter: brightness(1.12) contrast(1.05) saturate(1.05)
+    drop-shadow(0 8px 16px rgba(0,0,0,.6)) drop-shadow(0 0 12px rgba(120,220,210,.22)); }
+@media (max-width: 960px) {
+  .topbar-center { display: none; }
+  #museumSwitchLabel { max-width: 90px; overflow: hidden; text-overflow: ellipsis; }
+}
+
+/* 新增 7 种游戏玩法 */
+.q-image-small { width: 180px; height: 180px; }
+.zoom-frame { overflow: hidden; }
+.zoom-frame img { max-width: none; max-height: none; width: 100%; height: 100%; object-fit: cover; transform: scale(2.35); animation: none; filter: drop-shadow(0 8px 16px rgba(0,0,0,.6)); }
+.order-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; max-width: 900px; margin: 0 auto; }
+.order-card {
+  display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 12px 8px; min-height: 180px;
+  border: 1px solid var(--border); border-radius: 10px; background: var(--glass); color: var(--text);
+  cursor: pointer; transition: .22s; font-family: var(--font);
+}
+.order-card:hover:not(.picked) { border-color: var(--cyan); transform: translateY(-4px); }
+.order-card img { width: 86px; height: 86px; object-fit: contain; }
+.order-card span { font-size: 12px; line-height: 1.4; text-align: center; }
+.order-card em { font-size: 10px; color: var(--cyan); font-style: normal; }
+.order-card.picked { border-color: var(--gold); background: rgba(233,184,114,.12); }
+.memory-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; max-width: 760px; margin: 0 auto; }
+.memory-card { height: 120px; cursor: pointer; perspective: 800px; }
+.mc-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .45s; }
+.memory-card.flipped .mc-inner, .memory-card.matched .mc-inner { transform: rotateY(180deg); }
+.mc-back, .mc-front {
+  position: absolute; inset: 0; backface-visibility: hidden; border-radius: 10px;
+  border: 1px solid var(--border); display: flex; align-items: center; justify-content: center;
+  background: radial-gradient(circle at 50% 40%, rgba(60,230,208,.16), rgba(6,12,22,.92));
+  color: var(--cyan); font-size: 26px; overflow: hidden; padding: 8px;
+}
+.mc-front { transform: rotateY(180deg); background: rgba(8,20,28,.95); color: var(--text); font-size: 12px; text-align: center; line-height: 1.5; }
+.mc-front img { max-width: 90%; max-height: 90%; object-fit: contain; }
+.memory-card.matched .mc-front { border-color: #4ade80; }
+@media (max-width: 760px) {
+  .order-grid, .memory-grid { grid-template-columns: repeat(2, 1fr); }
+  .zoom-frame img { transform: scale(1.8); }
+}
